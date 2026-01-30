@@ -99,7 +99,7 @@ cdn:
 
 # the avatar on sidebar, support local or CORS resources
 avatar:
-
+https://www.treehugger.com/thmb/t74dA1ZS1aWOBhp_fPaWQ17T914=/3707x2471/filters:no_upscale():max_bytes(150000):strip_icc()/jellyfish-108730499-142049d6bd7d408bbbca49e1cd95b293.jpg
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
 social_preview_image: # string, local or CORS resources
